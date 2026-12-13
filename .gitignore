@@ -1,0 +1,11 @@
+results/
+data/*.mat
+data/*.zip
+__pycache__/
+*.pt
+*.pkl
+*.npz
+*.png
+*.pdf
+figures/
+paper/
